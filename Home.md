@@ -8,7 +8,7 @@ Welcome to the Connect_Esp_Windows wiki!
 Далее у нас открывается 3 метода и 1 перегрузка.
 
 1. **void Send(String key, int value)**
-2. **void Send(String key, int value)**
+2. **void Send(String key, String value)**
 3. **String GetData(String key)**
 4. **ServerData GetServerData()**
 
