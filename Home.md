@@ -8,7 +8,7 @@
 
 Этот класс позволяет использовать 3 метода и 1 перегрузку.
 
-1. **void Send(String key, int value)** // Отправка числа на ESP
-2. **void Send(String key, String value)** // Отправка строки на ESP
-3. **String GetData(String key)** // Получение строки из ESP
-4. **ServerData GetServerData()** // Получение модели данных из ESP. Отличие от верхнего в том что мы получаем данные и преобразуем их в класс, после чего можем удобно пользоваться им.
+1. **void Send(String key, int value)** _// Отправка числа на ESP_
+2. **void Send(String key, String value)** _// Отправка строки на ESP_
+3. **String GetData(String key)** // _Получение строки из ESP_
+4. **ServerData GetServerData()** // _Получение модели данных из ESP. Отличие от верхнего в том что мы получаем данные и преобразуем их в класс, после чего можем удобно пользоваться им._
