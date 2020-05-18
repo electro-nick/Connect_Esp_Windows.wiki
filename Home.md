@@ -32,10 +32,16 @@
 Данный метод необходимо вызывать в отдельном потоке.
 Для начала инициализируем классс таймера.
 
-`Timer timer = new Timer();`
-***
+* `Timer timer = new Timer();`
+* `timer.Interval = 1000;`
+* `timer.Tick += new EventHandler(TimerEventProcessor);`
+* `timer.Start();`
 
-`timer.Interval = 1000;`
-`timer.Tick += new EventHandler(TimerEventProcessor);`
-`timer.Start();`
+Далее прописываем функцию, которая будет вызываться каждую 1000 миллисекунду.
+
+* `private void TimerEventProcessor(object sender, EventArgs e)`
+
+После чего в ней получаем данные из ESP.
+
+* `ServerData serverData = udp.GetServerData();`
 
