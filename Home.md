@@ -46,3 +46,5 @@
 * `ServerData serverData = udp.GetServerData();`
 
 Более наглядно видно в коде:
+
+![](https://github.com/electro-nick/Connect_Esp_Windows/blob/master/images/code3.png)
