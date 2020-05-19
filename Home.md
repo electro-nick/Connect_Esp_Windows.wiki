@@ -11,10 +11,10 @@
 **Перегрузка** в c#: это методы, которые имеют одно и то же имя, но разные входные параметры. В данном случае это метод **Send**.
 
 ### Методы:
-1. `void Send(String key, int value)`
-2. `void Send(String key, String value)`
-3. `String GetData(String key)`
-4. `ServerData GetServerData()`
+1. `void Send(String key, int value);`
+2. `void Send(String key, String value);`
+3. `String GetData(String key);`
+4. `ServerData GetServerData();`
 
 ### Описание:
 1. Отправка числа на ESP
@@ -26,8 +26,8 @@
 
 1. `udp.Send("power", 1);` - Включить лампу.
 2. `udp.Send("brightness", 60);` - Установить яркость лампы. от 0 до 255.
-3. `udp.Send("mode", 2);` - Устанавливает 2 режим работы лампы.
-4. `udp.GetServerData();` - Тут уже сложнее. 
+3. `udp.Send("mode", 2);` - Установить 2 режим работы лампы.
+4. `udp.GetServerData();` - Тут уже сложнее. Более подробно описано ниже.
 
 Данный метод необходимо вызывать в отдельном потоке.
 Для начала инициализируем классс таймера.
@@ -37,7 +37,7 @@
 * `timer.Tick += new EventHandler(TimerEventProcessor);`
 * `timer.Start();`
 
-Далее прописываем функцию, которая будет вызываться каждую 1000 миллисекунду.
+Далее прописываем функцию, которая будет вызываться каждую 1000 миллисекунду. То есть 1 секунду.
 
 * `private void TimerEventProcessor(object sender, EventArgs e)`
 
@@ -45,3 +45,4 @@
 
 * `ServerData serverData = udp.GetServerData();`
 
+Более наглядно видно в коде:
